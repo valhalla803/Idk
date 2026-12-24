@@ -1,0 +1,130 @@
+{
+  "file": "public/audio/tiktok_138.mp3",
+  "original_source": "/home/antigravity/valhalla803/Idk/tiktok_138.mp3",
+  "metadata": {
+    "duration_seconds": 26.8451,
+    "duration_frames_30fps": 805,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "format": "mp3"
+  },
+  "musical_analysis": {
+    "estimated_bpm": 143.55,
+    "beat_interval_seconds": 0.418,
+    "bar_duration_seconds": 1.672,
+    "total_detected_beats": 59,
+    "key_beat_timestamps_seconds": [
+      1.614, 2.032, 2.461, 2.879, 3.309, 3.727, 4.145, 4.574,
+      4.992, 5.41, 5.84, 6.258, 6.676, 7.105, 7.523, 7.953,
+      8.371, 8.8, 9.218, 9.648, 10.066, 10.484, 10.913, 11.331,
+      11.749, 12.179, 12.597, 13.026, 13.444, 13.862, 14.292, 14.71,
+      15.128, 15.546, 15.975, 16.405, 16.823, 17.252, 17.67, 18.1,
+      18.518, 18.936, 19.365, 19.783, 20.201, 20.631, 21.049, 21.478,
+      21.896, 22.326, 22.744, 23.162, 23.58, 24.009, 24.427, 24.857,
+      25.275, 25.693, 26.122
+    ],
+    "key_onset_timestamps_seconds": [
+      0.035, 0.766, 1.602, 2.032, 3.297, 4.992, 6.676, 8.162,
+      9.648, 11.749, 13.444, 14.71, 16.405, 17.85, 19.365,
+      21.049, 22.744, 24.857
+    ],
+    "dynamic_dips_seconds": [
+      { "time": 0.0, "rms_db": -21.77, "note": "Opening entrance" },
+      { "time": 1.5, "rms_db": -20.29, "note": "Post-'Harvey' breath" },
+      { "time": 12.5, "rms_db": -19.36, "note": "Instrumental breath before second 'Harvey'" },
+      { "time": 15.0, "rms_db": -19.04, "note": "Second 'Harvey' breath" },
+      { "time": 21.0, "rms_db": -18.80, "note": "Transition into 'Crazy for you, oh boy'" },
+      { "time": 26.0, "rms_db": -19.33, "note": "Outro decay" }
+    ]
+  },
+  "lyric_sections": [
+    {
+      "scene_id": "SCENE_01",
+      "lyric": "Harvey",
+      "start_sec": 0.0,
+      "vocal_start_sec": 0.77,
+      "end_sec": 2.1,
+      "start_frame": 0,
+      "end_frame": 63,
+      "duration_frames": 63,
+      "musical_cue": "Opening pickup into first vocal entrance on 'Harvey' (0.77s), breath dip at 1.50s"
+    },
+    {
+      "scene_id": "SCENE_02",
+      "lyric": "Nobody knows what I see",
+      "start_sec": 2.1,
+      "vocal_start_sec": 2.1,
+      "end_sec": 5.0,
+      "start_frame": 63,
+      "end_frame": 150,
+      "duration_frames": 87,
+      "musical_cue": "Steady dreamy groove, guitar/synth shimmer, first visual world reveal"
+    },
+    {
+      "scene_id": "SCENE_03",
+      "lyric": "Nobody knows I'm waiting",
+      "start_sec": 5.0,
+      "vocal_start_sec": 5.0,
+      "end_sec": 8.17,
+      "start_frame": 150,
+      "end_frame": 245,
+      "duration_frames": 95,
+      "musical_cue": "Longer sustained phrasing, melancholic waiting mood"
+    },
+    {
+      "scene_id": "SCENE_04",
+      "lyric": "Waiting for you to call",
+      "start_sec": 8.17,
+      "vocal_start_sec": 8.17,
+      "end_sec": 13.43,
+      "start_frame": 245,
+      "end_frame": 403,
+      "duration_frames": 158,
+      "musical_cue": "Vocal sustain on 'call' (10.5s-11.75s) followed by 1.7s instrumental pause/tension (11.75s-13.43s)"
+    },
+    {
+      "scene_id": "SCENE_05",
+      "lyric": "Harvey",
+      "start_sec": 13.43,
+      "vocal_start_sec": 13.44,
+      "end_sec": 14.8,
+      "start_frame": 403,
+      "end_frame": 444,
+      "duration_frames": 41,
+      "musical_cue": "Strong beat return at 13.444s — sharp crimson film-burn interruption"
+    },
+    {
+      "scene_id": "SCENE_06",
+      "lyric": "Nobody knows what I see",
+      "start_sec": 14.8,
+      "vocal_start_sec": 14.8,
+      "end_sec": 17.87,
+      "start_frame": 444,
+      "end_frame": 536,
+      "duration_frames": 92,
+      "musical_cue": "Second half deepens — slightly more fragmented surreal memory cuts"
+    },
+    {
+      "scene_id": "SCENE_07",
+      "lyric": "Everyone thinks I'm crazy",
+      "start_sec": 17.87,
+      "vocal_start_sec": 17.87,
+      "end_sec": 21.17,
+      "start_frame": 536,
+      "end_frame": 635,
+      "duration_frames": 99,
+      "musical_cue": "Emotional tension peak, psychological disorientation and reflections"
+    },
+    {
+      "scene_id": "SCENE_08",
+      "lyric": "Crazy for you, oh boy",
+      "start_sec": 21.17,
+      "vocal_start_sec": 21.17,
+      "end_sec": 26.83,
+      "start_frame": 635,
+      "end_frame": 805,
+      "duration_frames": 170,
+      "musical_cue": "Final emotional convergence (21.17s-24.86s), then outro decay (24.86s-26.83s) fading to 'NOBODY KNOWS' title card and darkness"
+    }
+  ]
+}
