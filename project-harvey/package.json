@@ -1,0 +1,26 @@
+{
+  "name": "project-harvey-nobody-knows",
+  "version": "1.0.0",
+  "description": "PROJECT HARVEY — NOBODY KNOWS cinematic music edit built with Remotion",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render:preview": "remotion render HarveyPreview output/HARVEY_PREVIEW.mp4 --codec=h264 --concurrency=2",
+    "render:final": "remotion render HarveyFinal output/HARVEY_FINAL.mp4 --codec=h264 --crf=16 --concurrency=2",
+    "render:still": "remotion still HarveyFinal output/final-frame.png --frame=last"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.290",
+    "@remotion/google-fonts": "^4.0.290",
+    "@remotion/media": "^4.0.290",
+    "@remotion/transitions": "^4.0.290",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.290"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
