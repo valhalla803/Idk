@@ -1,6 +1,6 @@
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
-import { CinematicClip } from '../components/video/CinematicClip';
+import { AnimeShot, AnimeRainLayer } from '../components/anime/AnimeMotion';
 import { EditorialTitle } from '../components/typography/EditorialTitle';
 import { ColorGradeWrapper } from '../components/effects/AnalogEffects';
 import { PALETTE } from '../config/theme';
@@ -11,31 +11,34 @@ export const Scene01Opening: React.FC<{ durationInFrames: number }> = ({
   return (
     <ColorGradeWrapper
       settings={{
-        brightness: 0.55,
-        contrast: 1.15,
-        saturation: 0.55,
-        blurAmount: 1.2,
-        grainIntensity: 0.28,
-        vignetteStrength: 0.85,
-        oliveWashOpacity: 0.14,
+        brightness: 0.72,
+        contrast: 1.12,
+        saturation: 0.85,
+        sepia: 0.1,
+        blurAmount: 0.4,
+        grainIntensity: 0.24,
+        vignetteStrength: 0.82,
+        oliveWashOpacity: 0.08,
       }}
     >
       <AbsoluteFill style={{ backgroundColor: PALETTE.shadowBlack }}>
-        <CinematicClip
-          src="footage/opt/rainy_night_window_lights.mp4"
-          trimBeforeSec={1.0}
+        <AnimeShot
+          src="anime/anime_01_rain_window.jpg"
           durationFrames={durationInFrames}
-          motion="slow-push"
-          opacity={0.34}
-          fadeInFrames={22}
-          fadeOutFrames={12}
-          baseScale={1.06}
+          camera="slow-push"
+          baseScale={1.04}
+          beatPulse={false}
+          entryFlash={false}
+          opacity={0.62}
+          fadeInFrames={20}
+          fadeOutFrames={10}
         />
+        <AnimeRainLayer intensity={0.42} />
       </AbsoluteFill>
       <EditorialTitle
         text="HARVEY"
         startFrame={10}
-        durationFrames={durationInFrames - 14}
+        durationFrames={durationInFrames - 13}
         variant="opening"
       />
     </ColorGradeWrapper>

@@ -1,62 +1,73 @@
 import React from 'react';
 import { Sequence } from 'remotion';
-import { CinematicClip } from '../components/video/CinematicClip';
+import {
+  AnimeShot,
+  FluorescentFlicker,
+  AnimeRainLayer,
+} from '../components/anime/AnimeMotion';
 import { ColorGradeWrapper } from '../components/effects/AnalogEffects';
 
 export const Scene07CrazyUncertainty: React.FC<{ durationInFrames: number }> = ({
   durationInFrames,
 }) => {
-  const shotADur = 38;
-  const shotBDur = 34;
+  const shotADur = 42;
+  const shotBDur = 30;
   const shotCDur = durationInFrames - shotADur - shotBDur;
 
   return (
     <ColorGradeWrapper
       settings={{
-        saturation: 0.62,
-        contrast: 1.16,
-        brightness: 0.84,
-        sepia: 0.18,
-        oliveWashOpacity: 0.18,
-        crimsonWashOpacity: 0.14,
-        grainIntensity: 0.28,
-        vignetteStrength: 0.76,
-        chromaticAberration: 1.5,
+        saturation: 0.88,
+        contrast: 1.12,
+        brightness: 0.9,
+        sepia: 0.08,
+        oliveWashOpacity: 0.08,
+        crimsonWashOpacity: 0.1,
+        grainIntensity: 0.26,
+        vignetteStrength: 0.74,
+        chromaticAberration: 1.4,
         jitterAmount: 1.0,
-        vhsDistortion: 0.12,
+        vhsDistortion: 0.14,
       }}
     >
-      {/* Shot 7A: Symmetrical silhouette framed between twin curtains */}
+      {/* Shot 7A: Glowing CRT TV on floor with protagonist silhouette in doorway */}
       <Sequence from={0} durationInFrames={shotADur}>
-        <CinematicClip
-          src="footage/opt/silhouette_looking_outside.mp4"
-          trimBeforeSec={1.0}
+        <AnimeShot
+          src="anime/anime_11_crt_tv_room.jpg"
           durationFrames={shotADur}
-          motion="slow-push"
+          camera="edit-punch-in"
           baseScale={1.06}
+          beatPulse
+          entryFlash
+          rgbSplitOnEntry
         />
+        <FluorescentFlicker strength={0.16} />
       </Sequence>
 
-      {/* Shot 7B: Stark empty dark concrete corridor */}
+      {/* Shot 7B: Flashback cut to protagonist's cracked mirror eyes */}
       <Sequence from={shotADur} durationInFrames={shotBDur}>
-        <CinematicClip
-          src="footage/opt/hallway_wall_light.mp4"
-          trimBeforeSec={0.5}
+        <AnimeShot
+          src="anime/anime_10_broken_mirror_eyes.jpg"
           durationFrames={shotBDur}
-          motion="pan-right"
-          baseScale={1.1}
+          camera="tilt-breathe"
+          baseScale={1.14}
+          beatPulse
+          entryFlash
+          rgbSplitOnEntry
         />
       </Sequence>
 
-      {/* Shot 7C: Curtains drifting slowly in empty room */}
+      {/* Shot 7C: Solitary protagonist on foggy night street under streetlamp */}
       <Sequence from={shotADur + shotBDur} durationInFrames={shotCDur}>
-        <CinematicClip
-          src="footage/opt/curtain_wind_window.mp4"
-          trimBeforeSec={1.0}
+        <AnimeShot
+          src="anime/anime_12_night_street_solitude.jpg"
           durationFrames={shotCDur}
-          motion="subtle-drift"
+          camera="drift-left"
           baseScale={1.06}
+          beatPulse
+          entryFlash
         />
+        <AnimeRainLayer intensity={0.35} />
       </Sequence>
     </ColorGradeWrapper>
   );

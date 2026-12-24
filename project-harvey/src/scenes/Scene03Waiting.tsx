@@ -1,6 +1,6 @@
 import React from 'react';
 import { Sequence } from 'remotion';
-import { CinematicClip } from '../components/video/CinematicClip';
+import { AnimeShot, AnimeDustMotes } from '../components/anime/AnimeMotion';
 import { ColorGradeWrapper } from '../components/effects/AnalogEffects';
 
 export const Scene03Waiting: React.FC<{ durationInFrames: number }> = ({
@@ -12,31 +12,35 @@ export const Scene03Waiting: React.FC<{ durationInFrames: number }> = ({
   return (
     <ColorGradeWrapper
       settings={{
-        saturation: 0.7,
-        contrast: 1.08,
-        brightness: 0.86,
-        sepia: 0.26,
-        oliveWashOpacity: 0.16,
-        grainIntensity: 0.22,
-        vignetteStrength: 0.72,
+        saturation: 0.92,
+        contrast: 1.05,
+        brightness: 0.94,
+        sepia: 0.1,
+        oliveWashOpacity: 0.08,
+        grainIntensity: 0.2,
+        vignetteStrength: 0.66,
       }}
     >
       <Sequence from={0} durationInFrames={shotADur}>
-        <CinematicClip
-          src="footage/opt/curtain_sunlight.mp4"
-          trimBeforeSec={0.2}
+        <AnimeShot
+          src="anime/anime_04_curtain_sunlight.jpg"
           durationFrames={shotADur}
-          motion="slow-pull"
+          camera="drift-right"
           baseScale={1.05}
+          beatPulse
+          entryFlash
         />
+        <AnimeDustMotes count={30} opacity={0.62} />
       </Sequence>
+
       <Sequence from={shotADur} durationInFrames={shotBDur}>
-        <CinematicClip
-          src="footage/opt/silhouette_window_night.mp4"
-          trimBeforeSec={1.5}
+        <AnimeShot
+          src="anime/anime_05_waiting_night.jpg"
           durationFrames={shotBDur}
-          motion="subtle-drift"
+          camera="edit-punch-out"
           baseScale={1.04}
+          beatPulse
+          entryFlash
         />
       </Sequence>
     </ColorGradeWrapper>

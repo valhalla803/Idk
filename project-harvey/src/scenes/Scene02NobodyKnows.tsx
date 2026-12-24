@@ -1,6 +1,10 @@
 import React from 'react';
 import { Sequence } from 'remotion';
-import { CinematicClip } from '../components/video/CinematicClip';
+import {
+  AnimeShot,
+  AnimeDustMotes,
+  FluorescentFlicker,
+} from '../components/anime/AnimeMotion';
 import { ColorGradeWrapper } from '../components/effects/AnalogEffects';
 
 export const Scene02NobodyKnows: React.FC<{ durationInFrames: number }> = ({
@@ -12,33 +16,38 @@ export const Scene02NobodyKnows: React.FC<{ durationInFrames: number }> = ({
   return (
     <ColorGradeWrapper
       settings={{
-        saturation: 0.68,
-        contrast: 1.12,
-        brightness: 0.88,
-        sepia: 0.22,
-        oliveWashOpacity: 0.2,
-        grainIntensity: 0.22,
-        vignetteStrength: 0.7,
+        saturation: 0.92,
+        contrast: 1.06,
+        brightness: 0.94,
+        sepia: 0.08,
+        oliveWashOpacity: 0.08,
+        grainIntensity: 0.2,
+        vignetteStrength: 0.65,
       }}
     >
       <Sequence from={0} durationInFrames={shotADur}>
-        <CinematicClip
-          src="footage/opt/silhouette_window_alone.mp4"
-          trimBeforeSec={1.5}
+        <AnimeShot
+          src="anime/anime_02_window_silhouette.jpg"
           durationFrames={shotADur}
-          motion="slow-push"
-          fadeInFrames={10}
+          camera="edit-punch-in"
           baseScale={1.04}
+          beatPulse
+          entryFlash
+          rgbSplitOnEntry
         />
+        <AnimeDustMotes count={22} opacity={0.45} />
       </Sequence>
+
       <Sequence from={shotADur} durationInFrames={shotBDur}>
-        <CinematicClip
-          src="footage/opt/corridor_flickering.mp4"
-          trimBeforeSec={1.0}
+        <AnimeShot
+          src="anime/anime_03_liminal_corridor.jpg"
           durationFrames={shotBDur}
-          motion="subtle-drift"
-          baseScale={1.05}
+          camera="slow-push"
+          baseScale={1.06}
+          beatPulse
+          entryFlash
         />
+        <FluorescentFlicker strength={0.18} />
       </Sequence>
     </ColorGradeWrapper>
   );
